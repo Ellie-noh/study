@@ -1,0 +1,69 @@
+# Data Processing
+numpy
+pandas
+scipy
+openpyxl
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+imbalanced-learn
+
+# Deep Learning
+torch
+torchvision
+
+# NLP & Transformers
+transformers
+datasets
+tokenizers
+sentence-transformers
+accelerate
+
+# LLM
+openai
+anthropic
+tiktoken
+
+# LLM Framework & Agent
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langgraph
+
+# RAG & Vector Database
+chromadb
+faiss-cpu
+pypdf
+
+# Backend & API
+fastapi
+uvicorn[standard]
+pydantic
+requests
+httpx
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# Environment & Utilities
+python-dotenv
+pyyaml
+tqdm
+
+# Jupyter Notebook
+jupyter
+ipykernel
+ipywidgets
+
+# Testing & Code Quality
+pytest
+ruff
